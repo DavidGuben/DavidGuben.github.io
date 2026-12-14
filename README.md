@@ -1,2 +1,2 @@
-# davidguben_folio_v2
-portfolio upgrade test repo
+# David Guben Portfolio
+Portfolio for web and app development.
